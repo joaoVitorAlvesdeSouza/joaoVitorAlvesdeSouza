@@ -1,57 +1,75 @@
-# JOTA. 👋
+```md
+<div align="center">
 
-### Computer Science Student | Backend Development | Data & Technology
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:5A189A,100:9D4EDD&height=180&section=header&text=JOTA.&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35)
 
-Olá! Sou estudante de **Ciência da Computação na Universidade Federal de Uberlândia (UFU)**, interessado em desenvolvimento de software, backend, dados e tecnologias que conectam sistemas.
+# プログラマ
 
-Gosto de aprender construindo projetos, explorando novas ferramentas e transformando ideias em aplicações funcionais.
+### Hi there! I'm Jota 👋
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B58CFF&center=true&vCenter=true&width=435&lines=Computer+Science+Student;Backend+Development;Data+%26+Technology;Building+things+with+code" />
 
-### 🧠 Tecnologias e ferramentas
-
-**Linguagens**
-- Python
-- PHP
-- JavaScript
-- SQL
-
-**Desenvolvimento**
-- HTML & CSS
-- FastAPI
-- SQLite
-- APIs REST
-
-**Ferramentas**
-- Git & GitHub
-- Linux / Fedora
-- Composer
+</div>
 
 ---
 
-### 🚀 Projetos
+<div align="center">
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [SujaCPF](https://github.com/joaoVitorAlvesdeSouza/sujacpf) | Aplicação web com cadastro e gerenciamento de dados. | PHP, SQLite, HTML, CSS |
-| PULSO | Plataforma de monitoramento de disponibilidade e desempenho de sites e APIs. | Python, FastAPI, SQLite |
+## 💻 GitHub Stats
 
----
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=joaoVitorAlvesdeSouza&show_icons=true&theme=tokyonight&hide_border=true&title_color=B58CFF&icon_color=B58CFF"/>
 
-### 🎯 Atualmente
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaoVitorAlvesdeSouza&layout=compact&theme=tokyonight&hide_border=true&title_color=B58CFF"/>
 
-- Desenvolvendo projetos para meu portfólio.
-- Estudando desenvolvimento backend e APIs.
-- Explorando bancos de dados e integração de sistemas.
-- Aprimorando meus conhecimentos em Python e SQL.
+</div>
 
 ---
 
-### 📫 Contato
+<div align="center">
 
-- GitHub: [@joaoVitorAlvesdeSouza](https://github.com/joaoVitorAlvesdeSouza)
-- LinkedIn: [Adicionar perfil]
+## 🛠️ Technologies & Tools
+
+<img src="https://skillicons.dev/icons?i=python,php,js,html,css,sqlite,git,linux&theme=dark" />
+
+</div>
 
 ---
 
-*Building things, learning constantly.*
+## 🌱 More Info
+
+- 🎓 Computer Science student at UFU.
+- 💻 Interested in Backend Development and Data Engineering.
+- ☁️ Currently exploring APIs, databases and cloud technologies.
+- 🚀 Always learning and building new projects.
+
+---
+
+<div align="center">
+
+## 📂 Projects
+
+**SujaCPF** — PHP, SQLite and backend development.
+
+**PULSO** — Website and API monitoring platform (in development).
+
+</div>
+
+---
+
+<div align="center">
+
+## 📫 Contact Me
+
+<a href="mailto:jvasouza31@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-10002B?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/joaoVitorAlvesdeSouza">
+  <img src="https://img.shields.io/badge/GitHub-10002B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:5A189A,100:9D4EDD&height=100&section=footer)
+
+</div>
+```
